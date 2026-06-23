@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<link href="styles/default2.css" type="text/css" rel="stylesheet"/>
+<<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Collection - Luxury Bride</title>
+    <link href="styles/default2.css" type="text/css" rel="stylesheet"/>
+    <link href="style.css" type="text/css" rel="stylesheet"/>
+</head>
+<body>
+
+<div id="draggable-back-btn" class="floating-back-btn" onclick="goToHome(event)">
+    <span>←</span>
+</div>
+
+<div class="title">
+    <h2>Luxury Bride</h2>
+    <p>Minimalist & Elegance</p>
+</div>
+
+<section class="products">
+
+    <div class="card">
+        <div class="img-container"> 
+            <img src="image/2a9ccee4ad9227e139180ed3a18d23a5.jpg" alt="Váy Công Chúa"> 
+        </div>
+        <div class="card-info">
+            <h3>Váy Công Chúa</h3>
+            <p>15.000.000 VNĐ</p>
+            <div class="cta-container">
+                <button class="btn-init" onclick="showActions(this)">Mua Ngay</button>
+                <div class="action-group">
+                    <button class="btn-confirm" onclick="location.href='lienhe.html'">Xác Nhận</button>
+                    <button class="btn-cancel" onclick="hideActions(this)">Hủy</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="img-container">
+            <img src="image/54a3bb404f262476ec4366294cd08570.jpg" alt="Váy Thanh Lịch">
+        </div>
+        <div class="card-info">
+            <h3>Váy Thanh Lịch</h3>
+            <p>18.000.000 VNĐ</p>
+            <div class="cta-container">
+                <button class="btn-init" onclick="showActions(this)">Mua Ngay</button>
+                <div class="action-group">
+                    <button class="btn-confirm" onclick="location.href='lienhe.html'">Xác Nhận</button>
+                    <button class="btn-cancel" onclick="hideActions(this)">Hủy</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="img-container">
+            <img src="image/993f8fd9af822b2b621de5402b4a8a8f.jpg" alt="Váy Hoàng Gia">
+        </div>
+        <div class="card-info">
+            <h3>Váy Hoàng Gia</h3>
+            <p>25.000.000 VNĐ</p>
+            <div class="cta-container">
+                <button class="btn-init" onclick="showActions(this)">Mua Ngay</button>
+                <div class="action-group">
+                    <button class="btn-confirm" onclick="location.href='lienhe.html'">Xác Nhận</button>
+                    <button class="btn-cancel" onclick="hideActions(this)">Hủy</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="img-container">
+          <img src="image/b13019320cb8586058aca950653006ed.jpg" alt="Váy Thiên Nga">
+        </div>
+        <div class="card-info">
+            <h3>Váy Thiên Nga Đắp Ren</h3>
+            <p>22.000.000 VNĐ</p>
+            <div class="cta-container">
+                <button class="btn-init" onclick="showActions(this)">Mua Ngay</button>
+                <div class="action-group">
+                    <button class="btn-confirm" onclick="location.href='lienhe.html'">Xác Nhận</button>
+                    <button class="btn-cancel" onclick="hideActions(this)">Hủy</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="img-container">
+          <img src="image/63dbc4bee4028893c3099323f4df61d8.jpg" alt="Váy Đuôi Cá">
+        </div>
+        <div class="card-info">
+            <h3>Váy Đuôi Cá Satin</h3>
+            <p>19.500.000 VNĐ</p>
+            <div class="cta-container">
+                <button class="btn-init" onclick="showActions(this)">Mua Ngay</button>
+                <div class="action-group">
+                    <button class="btn-confirm" onclick="location.href='lienhe.html'">Xác Nhận</button>
+                    <button class="btn-cancel" onclick="hideActions(this)">Hủy</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="img-container">
+            <img src="image/6bbc26129280e254a7f8fd083cddbd79.jpg" alt="Váy Ngọc Trai">
+        </div>
+        <div class="card-info">
+            <h3>Váy Ngọc Trai Vintage</h3>
+            <p>31.000.000 VNĐ</p>
+            <div class="cta-container">
+                <button class="btn-init" onclick="showActions(this)">Mua Ngay</button>
+                <div class="action-group">
+                    <button class="btn-confirm" onclick="location.href='lienhe.html'">Xác Nhận</button>
+                    <button class="btn-cancel" onclick="hideActions(this)">Hủy</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Luxury Bride | Premium Bridal Experience
+</footer>
+
+<script>
+    // --- JS Xử lý ẩn/hiện cụm nút Mua ---
+    function showActions(button) {
+        button.style.display = 'none';
+        const actionGroup = button.nextElementSibling;
+        actionGroup.style.display = 'flex';
+    }
+
+    function hideActions(button) {
+        const actionGroup = button.parentElement;
+        actionGroup.style.display = 'none';
+        const initButton = actionGroup.previousElementSibling;
+        initButton.style.display = 'inline-block';
+    }
+
+    // --- JS Xử lý Kéo thả (Drag & Drop) nút Quay lại ---
+    const dragBtn = document.getElementById("draggable-back-btn");
+    let isDragging = false;
+    let hasMoved = false; // Phân biệt giữa Click và Kéo rê
+    let offsetX, offsetY;
+
+    // Sự kiện khi nhấn chuột / chạm tay vào nút
+    function startDrag(e) {
+        isDragging = true;
+        hasMoved = false;
+        dragBtn.style.transition = "none"; // Tắt hiệu ứng mượt khi đang kéo
+
+        const clientX = e.type === "touchstart" ? e.touches[0].clientX : e.clientX;
+        const clientY = e.type === "touchstart" ? e.touches[0].clientY : e.clientY;
+
+        offsetX = clientX - dragBtn.getBoundingClientRect().left;
+        offsetY = clientY - dragBtn.getBoundingClientRect().top;
+
+        document.addEventListener("mousemove", drag);
+        document.addEventListener("touchmove", drag, { passive: false });
+        document.addEventListener("mouseup", stopDrag);
+        document.addEventListener("touchend", stopDrag);
+    }
+
+    // Sự kiện khi đang kéo di chuyển
+    function drag(e) {
+        if (!isDragging) return;
+        hasMoved = true;
+        if (e.cancelable) e.preventDefault(); // Chặn cuộn màn hình khi đang kéo trên điện thoại
+
+        const clientX = e.type === "touchmove" ? e.touches[0].clientX : e.clientX;
+        const clientY = e.type === "touchmove" ? e.touches[0].clientY : e.clientY;
+
+        let left = clientX - offsetX;
+        let top = clientY - offsetY;
+
+        // Giới hạn không cho nút kéo ra ngoài rìa màn hình
+        const maxLeft = window.innerWidth - dragBtn.offsetWidth - 10;
+        const maxTop = window.innerHeight - dragBtn.offsetHeight - 10;
+
+        left = Math.max(10, Math.min(left, maxLeft));
+        top = Math.max(10, Math.min(top, maxTop));
+
+        dragBtn.style.left = left + "px";
+        dragBtn.style.top = top + "px";
+        dragBtn.style.right = "auto"; // Hủy cố định bên phải gốc
+        dragBtn.style.bottom = "auto"; // Hủy cố định bên dưới gốc
+    }
+
+    // Sự kiện khi thả tay / nhả chuột ra
+    function stopDrag() {
+        isDragging = false;
+        document.removeEventListener("mousemove", drag);
+        document.removeEventListener("touchmove", drag);
+        document.removeEventListener("mouseup", stopDrag);
+        document.removeEventListener("touchend", stopDrag);
+    }
+
+    // Xử lý chuyển hướng trang (Chỉ chuyển hướng khi bấm click thường, không phải đang kéo)
+    function goToHome(e) {
+        if (hasMoved) return; 
+        location.href = 'trangchu.html';
+    }
+
+    // Đăng ký sự kiện
+    dragBtn.addEventListener("mousedown", startDrag);
+    dragBtn.addEventListener("touchstart", startDrag, { passive: true });
+</script>
+
+</body>
+</html>

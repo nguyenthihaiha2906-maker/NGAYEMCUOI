@@ -1,0 +1,428 @@
+@charset "utf-8";
+/* --- ĐỊNH DẠNG NỀN TẢNG TỐI GIẢN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #fefdfb; /* Màu trắng kem ngọc trai cực nhẹ */
+    color: #2c2520;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* --- TIÊU ĐỀ LUXURY --- */
+.title {
+    text-align: center;
+    margin: 90px 0 60px;
+    padding: 0 20px;
+}
+
+.title h2 {
+    font-size: 38px;
+    font-weight: 300;
+    color: #1a1613;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.title p {
+    font-size: 14px;
+    color: #8a7e72;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* --- LƯỚI 6 SẢN PHẨM --- */
+.products {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 50px 40px;
+    padding-bottom: 80px;
+}
+
+.card {
+    background: transparent;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.img-container {
+    height: 460px;
+    overflow: hidden;
+    border-radius: 16px;
+    position: relative;
+    background: #f5f5f5;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.card:hover .img-container img {
+    transform: scale(1.04);
+}
+
+.card-info {
+    padding: 20px 10px 0;
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 19px;
+    color: #1a1613;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.card p {
+    color: #b89243;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+/* --- KHU VỰC ĐIỀU KHIỂN NÚT BẤM --- */
+.cta-container {
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Nút Mua ban đầu */
+.btn-init {
+    padding: 11px 35px;
+    border: 1px solid #1a1613;
+    border-radius: 4px;
+    background: #1a1613;
+    color: #f7e7ce;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-init:hover {
+    background: #b89243;
+    border-color: #b89243;
+    color: white;
+}
+
+/* Cụm nút Chọn Mua / Hủy ẩn mặc định */
+.action-group {
+    display: none; /* Ẩn đi khi chưa bấm */
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    animation: fadeIn 0.3s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.btn-confirm {
+    padding: 11px 22px;
+    border: 1px solid #b89243;
+    border-radius: 4px;
+    background: #b89243;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-confirm:hover {
+    background: #1a1613;
+    border-color: #1a1613;
+    color: #f7e7ce;
+}
+
+.btn-cancel {
+    padding: 11px 15px;
+    border: none;
+    background: transparent;
+    color: #8a7e72;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.btn-cancel:hover {
+    color: #c92a2a;
+}
+
+/* --- ĐIỀU HƯỚNG TRANG CHỦ --- */
+.navigation-hub {
+    text-align: center;
+    padding: 60px 20px 100px;
+}
+
+.navigation-hub a {
+    display: inline-block;
+    text-decoration: none;
+    color: #1a1613;
+    font-weight: 500;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #1a1613;
+    padding-bottom: 4px;
+    transition: all 0.3s ease;
+}
+
+.navigation-hub a:hover {
+    color: #b89243;
+    border-color: #b89243;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: #12100e;
+    color: #736b63;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}/* CSS Document */
+
+/* --- ĐỊNH DẠNG NỀN TẢNG TỐI GIẢN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #fefdfb; /* Màu trắng kem ngọc trai cực nhẹ */
+    color: #2c2520;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* --- NÚT QUAY LẠI DI ĐỘNG (Floating & Draggable) --- */
+.floating-back-btn {
+    position: fixed;
+    bottom: 30px;  /* Vị trí xuất hiện mặc định ban đầu */
+    right: 30px;   /* Nằm ở góc dưới bên phải màn hình */
+    width: 55px;
+    height: 55px;
+    background: #1a1613;
+    color: #f7e7ce;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    cursor: move; /* Biến con trỏ thành icon di chuyển */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    z-index: 9999; /* Luôn nổi lên trên cùng các thành phần khác */
+    user-select: none;
+    touch-action: none;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.floating-back-btn:hover {
+    background: #b89243;
+    color: white;
+    transform: scale(1.05);
+}
+
+.floating-back-btn active {
+    transform: scale(0.95);
+}
+
+/* --- TIÊU ĐỀ LUXURY --- */
+.title {
+    text-align: center;
+    margin: 90px 0 60px;
+    padding: 0 20px;
+}
+
+.title h2 {
+    font-size: 38px;
+    font-weight: 300;
+    color: #1a1613;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.title p {
+    font-size: 14px;
+    color: #8a7e72;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* --- LƯỚI 6 SẢN PHẨM --- */
+.products {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 50px 40px;
+    padding-bottom: 80px;
+}
+
+.card {
+    background: transparent;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.img-container {
+    height: 460px;
+    overflow: hidden;
+    border-radius: 16px;
+    position: relative;
+    background: #f5f5f5;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.card:hover .img-container img {
+    transform: scale(1.04);
+}
+
+.card-info {
+    padding: 20px 10px 0;
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 19px;
+    color: #1a1613;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.card p {
+    color: #b89243;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+/* --- KHU VỰC ĐIỀU KHIỂN NÚT BẤM --- */
+.cta-container {
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.btn-init {
+    padding: 11px 35px;
+    border: 1px solid #1a1613;
+    border-radius: 4px;
+    background: #1a1613;
+    color: #f7e7ce;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-init:hover {
+    background: #b89243;
+    border-color: #b89243;
+    color: white;
+}
+
+.action-group {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    animation: fadeIn 0.3s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.btn-confirm {
+    padding: 11px 22px;
+    border: 1px solid #b89243;
+    border-radius: 4px;
+    background: #b89243;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-confirm:hover {
+    background: #1a1613;
+    border-color: #1a1613;
+    color: #f7e7ce;
+}
+
+.btn-cancel {
+    padding: 11px 15px;
+    border: none;
+    background: transparent;
+    color: #8a7e72;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.btn-cancel:hover {
+    color: #c92a2a;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: #12100e;
+    color: #736b63;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}

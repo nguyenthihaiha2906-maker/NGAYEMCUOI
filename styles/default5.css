@@ -1,0 +1,290 @@
+/* =========================================================
+   FILE CSS CHUẨN HOÁ CHỐNG LỖI GIAO DIỆN - LUXURY BRIDE
+   ========================================================= */
+
+/* 1. RESET ĐỂ TRÁNH XUNG ĐỘT TRÌNH DUYỆT */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fdfbf7; /* Màu kem hoàng gia sang trọng */
+    color: #444;
+    line-height: 1.6;
+}
+
+/* 2. MENU ĐIỀU HƯỚNG CHUẨN ĐẸP */
+nav {
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    box-shadow: 0 3px 15px rgba(200, 164, 107, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.nav-logo {
+    text-decoration: none;
+    color: #c8a46b;
+    font-weight: bold;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #c8a46b;
+}
+
+/* 3. HEADER BANNER KHÔNG BỊ KHUẤT */
+header {
+    background: linear-gradient(rgba(200, 164, 107, 0.25), rgba(0, 0, 0, 0.65)),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.5);
+    width: 100%;
+}
+
+header h1 {
+    font-size: 50px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 20px;
+    font-weight: 300;
+}
+
+/* 4. KHUNG LIÊN HỆ CHỐNG TRÀN (RESPONSIVE FLEXBOX) */
+.contact {
+    width: 90%;
+    max-width: 1100px;
+    margin: 60px auto;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title h2 {
+    color: #c8a46b; 
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.title p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Khối hộp chia đôi màn hình tự động co giãn */
+.contact-box {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap; /* Tự động xuống hàng trên điện thoại */
+}
+
+.info, .form {
+    flex: 1;
+    min-width: 300px; /* Chống méo form trên màn hình nhỏ */
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(200, 164, 107, 0.06);
+    border: 1px solid rgba(200, 164, 107, 0.15);
+}
+
+.info h3, .form h3 {
+    color: #c8a46b;
+    font-size: 24px;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.info h3::after, .form h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 3px;
+    background: #e5ba73;
+    border-radius: 3px;
+}
+
+.info p {
+    margin: 18px 0;
+    font-size: 15.5px;
+}
+
+.info-quote {
+    color: #777; 
+    font-style: italic; 
+    margin-top: 30px !important;
+    border-left: 3px solid #e5ba73;
+    padding-left: 12px;
+}
+
+/* 5. ĐỊNH DẠNG Ô NHẬP LIỆU & FIX LỖI HIỂN THỊ DÒNG BÁO LỖI */
+.input-group {
+    position: relative;
+    margin-bottom: 15px; /* Khoảng cách an toàn cho mỗi ô */
+    text-align: left;
+}
+
+/* Thiết kế ô nhập văn bản thống nhất */
+.input-group input, 
+.input-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e6decb;
+    background-color: #fdfdfb;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    outline: none;
+    margin-bottom: 4px; /* Chừa khoảng trống rất nhỏ cho chữ báo lỗi */
+}
+
+input:focus, textarea:focus {
+    border-color: #c8a46b;
+    box-shadow: 0 0 8px rgba(200, 164, 107, 0.25);
+    background-color: #ffffff;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* Ô nhập ngày tháng đặc biệt */
+.date-input-wrapper label {
+    display: block;
+    font-size: 13.5px;
+    color: #c8a46b;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+/* CHỮ BÁO LỖI MÀU ĐỎ KHÔNG LÀM VỠ FORM */
+.error-msg {
+    display: block;
+    color: #d93025;
+    font-size: 12.5px;
+    font-style: italic;
+    min-height: 18px; /* Giữ chỗ trước, tránh đẩy form thụt thò khi hiện lỗi */
+    padding-left: 4px;
+}
+
+/* Đổi màu viền sang đỏ khi nhập sai */
+.input-group.invalid-input input,
+.input-group.invalid-input textarea {
+    border-color: #d93025 !important;
+    background-color: #fff6f6;
+}
+
+/* 6. NÚT BẤM HOÀNG GIA */
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #e5ba73, #c8a46b);
+    color: #ffffff;
+    font-size: 16.5px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(200, 164, 107, 0.25);
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(200, 164, 107, 0.4);
+    background: linear-gradient(135deg, #c8a46b, #b58f55);
+}
+
+/* NÚT QUAY LẠI TRANG CHỦ CÓ ICON MŨI TÊN */
+.back {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.back a {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #2b2b2b, #111111);
+    color: #ffd700;
+    padding: 14px 35px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    border: 2px solid #c8a46b;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.icon-back {
+    width: 18px;
+    height: 18px;
+    fill: #ffd700;
+    transition: transform 0.3s ease;
+}
+
+.back a:hover {
+    background: linear-gradient(135deg, #c8a46b, #e5ba73);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(200, 164, 107, 0.35);
+    border-color: transparent;
+}
+
+.back a:hover .icon-back {
+    fill: #ffffff;
+    transform: translateX(-4px); /* Mũi tên giật lùi sinh động */
+}
+
+/* 7. FOOTER CHUẨN ĐÁY TRANG */
+footer {
+    background: #1a160e;
+    color: #f8f9fa;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+    font-size: 14px;
+    border-top: 3px solid #c8a46b;
+    width: 100%;
+}

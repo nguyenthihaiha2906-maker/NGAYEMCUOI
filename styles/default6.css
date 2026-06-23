@@ -1,0 +1,290 @@
+@charset "utf-8";
+/* --- ĐỊNH DẠNG NỀN TẢNG --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fdfcf9; /* Nền kem ngọc trai sang trọng */
+    color: #3a332a;
+    line-height: 1.6;
+}
+
+/* --- BANNER ĐẦU TRANG SANG TRỌNG --- */
+header {
+    height: 60vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.header-bg {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(rgba(28, 25, 22, 0.4), rgba(28, 25, 22, 0.75)),
+                url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+    z-index: 1;
+    transform: scale(1.02);
+}
+
+.header-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+header h1 {
+    font-size: 56px;
+    font-weight: 300;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: #f7e7ce;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    color: #f8f9fa;
+}
+
+/* --- TIÊU ĐỀ BỘ SƯU TẬP --- */
+.title {
+    text-align: center;
+    margin: 80px 0 50px 0;
+}
+
+.title h2 {
+    font-size: 36px;
+    color: #1a160e;
+    font-weight: 400;
+    letter-spacing: 2px;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.title h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background: #c8a46b;
+}
+
+/* --- LƯỚI SẢN PHẨM --- */
+.products {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    padding-bottom: 80px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(28, 25, 22, 0.04);
+    border: 1px solid rgba(200, 164, 107, 0.15);
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(200, 164, 107, 0.18);
+    border-color: #c8a46b;
+}
+
+.img-container {
+    height: 440px;
+    overflow: hidden;
+    position: relative;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.card:hover .img-container img {
+    transform: scale(1.06);
+}
+
+.card-content {
+    padding: 30px 25px;
+    text-align: center;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    color: #1a160e;
+    margin-bottom: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.card-content p {
+    color: #b58f2d;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.card-content button {
+    background: linear-gradient(135deg, #1c1916, #3a332d);
+    color: #f7e7ce;
+    border: 1px solid #c8a46b;
+    padding: 12px 32px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.card-content button:hover {
+    background: linear-gradient(135deg, #d4af37, #b58f2d);
+    color: white;
+    box-shadow: 0 5px 15px rgba(181, 143, 45, 0.4);
+}
+
+/* --- KHỐI TƯ VẤN ĐĂNG KÝ --- */
+.consultation {
+    background: white;
+    padding: 80px 20px;
+    text-align: center;
+    border-top: 1px solid rgba(200, 164, 107, 0.15);
+}
+
+.consultation h2 {
+    font-size: 32px;
+    color: #1a160e;
+    margin-bottom: 15px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.consultation p {
+    max-width: 650px;
+    margin: auto;
+    margin-bottom: 35px;
+    color: #61584c;
+    font-size: 15.5px;
+}
+
+.consultation-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.consultation-form input {
+    width: 380px;
+    padding: 16px 28px;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    outline: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.consultation-form input:focus {
+    border-color: #c8a46b;
+    box-shadow: 0 0 10px rgba(200, 164, 107, 0.2);
+}
+
+.consultation-form button {
+    background: #1a160e;
+    color: #f7e7ce;
+    border: 1px solid #c8a46b;
+    padding: 16px 40px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.consultation-form button:hover {
+    background: #c8a46b;
+    color: white;
+}
+
+/* --- KHU VỰC QUAY LẠI TRANG CHỦ PHÍA DƯỚI --- */
+.back-to-home {
+    text-align: center;
+    padding: 50px 20px;
+    background: #faf7f2;
+    border-top: 1px solid rgba(200, 164, 107, 0.1);
+}
+
+.back-to-home a {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: #1a160e;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border: 1px solid #1a160e;
+    padding: 14px 35px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.back-to-home a:hover {
+    background: #1a160e;
+    color: #f7e7ce;
+    border-color: #1a160e;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* --- FOOTER ĐỒNG BỘ ĐẲNG CẤP --- */
+footer {
+    background: #16130d;
+    color: #a39b8f;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 14px;
+    border-top: 3px solid #c8a46b;
+    letter-spacing: 0.5px;
+}
+
+/* Tối ưu hiển thị di động */
+@media (max-width: 768px) {
+    header h1 { font-size: 42px; }
+    header p { font-size: 15px; }
+    .title h2 { font-size: 30px; }
+    .consultation-form input { width: 100%; max-width: 380px; }
+}/* CSS Document */
+

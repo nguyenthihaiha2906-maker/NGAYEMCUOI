@@ -1,0 +1,274 @@
+/* =========================================================
+   RESET CƠ BẢN VÀ STYLE CHUẨN SANG TRỌNG HOÀNG GIA
+   ========================================================= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fffdf9;
+    color: #333;
+}
+
+/* Thanh thông báo phía trên */
+.top-bar {
+    background: linear-gradient(90deg, #b89742, #d4af37, #b89742);
+    color: #fff;
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Giao diện Header mới đầy đặn, quý phái */
+.luxury-header {
+    padding: 80px 20px;
+    background: radial-gradient(circle, #ffffff 0%, #faf6f0 100%);
+    text-align: center;
+    border-bottom: 1px solid rgba(184, 151, 66, 0.2);
+}
+.luxury-header h1 {
+    font-size: 3.5rem;
+    color: #b89742;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+}
+.luxury-header .tagline {
+    font-size: 1.1rem;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+.luxury-header .sub-title {
+    font-style: italic;
+    color: #777;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+.luxury-header .header-divider {
+    color: #b89742;
+    margin-top: 20px;
+    letter-spacing: 5px;
+}
+
+/* Nút quay lại tròn di chuyển tự do */
+.btn-back-floating {
+    position: fixed;
+    top: 140px;
+    left: 25px;
+    z-index: 99999;
+    background: linear-gradient(135deg, #b89742, #d4af37);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(184, 151, 66, 0.4);
+    cursor: grab;
+    touch-action: none;
+    transition: transform 0.2s;
+}
+.btn-back-floating svg {
+    width: 24px;
+    height: 24px;
+    fill: white;
+}
+.btn-back-floating:hover {
+    transform: scale(1.1);
+}
+
+/* Khối nội dung giới thiệu */
+.gioithieu {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+.gioithieu h2 {
+    color: #b89742;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+.intro-lead {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 40px;
+}
+
+/* Lưới tính năng */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.feature-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    border: 1px solid #f3ebd7;
+    transition: transform 0.3s;
+}
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+.feature-icon {
+    font-size: 2.5rem;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+.feature-card h3 {
+    color: #b89742;
+    margin-bottom: 10px;
+}
+.feature-card p {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.btn-explore {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #222;
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    border: 1px solid #b89742;
+    transition: 0.3s;
+}
+.btn-explore:hover {
+    background: #b89742;
+    color: white;
+}
+
+/* =========================================================
+   FIX SỬA LỖI HỆ THỐNG KHUNG CHAT (CHATBOX STYLING)
+   ========================================================= */
+#chat-wrapper {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 999999;
+}
+.chat-trigger {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #b89742, #d4af37);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.chat-box {
+    position: absolute;
+    bottom: 75px;
+    right: 0;
+    width: 320px;
+    height: 400px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(20px) scale(0.9);
+    pointer-events: none;
+    transition: all 0.3s ease;
+    border: 1px solid #efe4cd;
+}
+.chat-box.active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+.chat-header {
+    background: #b89742;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.chat-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+.chat-messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background: #faf8f5;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.msg {
+    max-width: 80%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+.msg.bot {
+    background: #fff;
+    align-self: flex-start;
+    border-bottom-left-radius: 2px;
+    border: 1px solid #eedebf;
+}
+.msg.user {
+    background: #b89742;
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 2px;
+}
+.chat-input-area {
+    display: flex;
+    padding: 10px;
+    background: white;
+    border-top: 1px solid #eee;
+}
+.chat-input-area input {
+    flex: 1;
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    border-radius: 20px;
+    outline: none;
+}
+.chat-input-area button {
+    background: #b89742;
+    color: white;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+/* Footer định dạng */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #aaa;
+    font-size: 0.85rem;
+}
